@@ -1,0 +1,118 @@
+/* ==========================================================================
+   TechLoop Design Tokens
+   Brand: TechLoop — Better Tech. Longer Life.
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --tl-orange-primary: #ff6b1a;
+  --tl-orange-secondary: #ff8a3d;
+  --tl-orange-hover: #ea580c;
+  --tl-orange-light: #fff1e6;
+  --tl-orange-tint: #fff8f2;
+
+  /* Neutrals & Surfaces */
+  --tl-bg-warm: #fffcf9;
+  --tl-bg-white: #ffffff;
+  --tl-bg-subtle: #f8fafc;
+  --tl-navy-dark: #111827;
+  --tl-footer-dark: #111827;
+
+  /* Typography Colors */
+  --tl-text-primary: #111827;
+  --tl-text-secondary: #64748b;
+  --tl-text-muted: #94a3b8;
+  --tl-text-inverse: #ffffff;
+
+  /* Borders */
+  --tl-border: #e8e8e8;
+  --tl-border-subtle: #f1f1f1;
+  --tl-border-strong: #d1d5db;
+  --tl-border-orange: rgba(255, 107, 26, 0.28);
+
+  /* Semantic Action Tokens */
+  --tl-action-primary: var(--tl-orange-primary);
+  --tl-action-primary-hover: var(--tl-orange-hover);
+  --tl-action-primary-text: #ffffff;
+
+  --tl-action-secondary-bg: #ffffff;
+  --tl-action-secondary-border: #e2e8f0;
+  --tl-action-secondary-text: #111827;
+  --tl-action-secondary-hover-bg: var(--tl-orange-light);
+  --tl-action-secondary-hover-border: var(--tl-orange-primary);
+
+  /* Semantic Surface & Card Tokens */
+  --tl-card-bg: #ffffff;
+  --tl-card-warm-bg: #fff8f2;
+  --tl-card-border: 1px solid var(--tl-border);
+
+  /* Semantic Status Tokens */
+  --tl-success: #15803d;
+  --tl-success-bg: #f0fdf4;
+  --tl-success-border: #bbf7d0;
+
+  --tl-error: #dc2626;
+  --tl-error-bg: #fef2f2;
+  --tl-error-border: #fecaca;
+
+  --tl-warning: #d97706;
+  --tl-warning-bg: #fffbeb;
+  --tl-warning-border: #fde68a;
+
+  --tl-info: #0284c7;
+  --tl-info-bg: #f0f9ff;
+
+  /* Typography Families */
+  --tl-font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --tl-font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --tl-font-accent: 'Caveat', 'Plus Jakarta Sans', cursive;
+
+  /* Layout & Spacing Scale */
+  --tl-container-max: 1280px;
+  --tl-container-px: 1rem;
+  --tl-nav-height: 72px;
+  --tl-section-gap: 3.5rem;
+  --tl-grid-gap: 1.25rem;
+
+  /* Border Radii */
+  --tl-radius-xs: 6px;
+  --tl-radius-sm: 10px;
+  --tl-radius-md: 14px;
+  --tl-radius-lg: 18px;
+  --tl-radius-xl: 24px;
+  --tl-radius-pill: 9999px;
+
+  /* Shadows */
+  --tl-shadow-xs: 0 1px 2px rgba(17, 24, 39, 0.04);
+  --tl-shadow-sm: 0 2px 8px rgba(17, 24, 39, 0.05);
+  --tl-shadow-md: 0 8px 24px rgba(17, 24, 39, 0.06);
+  --tl-shadow-lg: 0 14px 36px rgba(17, 24, 39, 0.09);
+  --tl-shadow-orange: 0 8px 20px rgba(255, 107, 26, 0.24);
+  --tl-shadow-focus: 0 0 0 3px rgba(255, 107, 26, 0.22);
+
+  /* Motion & Transitions */
+  --tl-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --tl-duration-fast: 150ms;
+  --tl-duration-base: 220ms;
+  --tl-duration-slow: 320ms;
+
+  /* Z-index layers */
+  --tl-z-base: 1;
+  --tl-z-sticky: 40;
+  --tl-z-dropdown: 50;
+  --tl-z-drawer: 60;
+  --tl-z-toast: 70;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --tl-container-px: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --tl-container-px: 2rem;
+    --tl-section-gap: 4.25rem;
+  }
+}

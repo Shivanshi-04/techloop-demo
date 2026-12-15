@@ -1,0 +1,178 @@
+@import "tailwindcss";
+@import "./design-tokens.css";
+@import "./typography.css";
+
+@theme {
+  --color-orange-primary: #ff6b1a;
+  --color-orange-secondary: #ff8a3d;
+  --color-orange-hover: #ea580c;
+  --color-orange-light: #fff1e6;
+  --color-warm-bg: #fffcf9;
+  --color-navy-dark: #111827;
+  --color-text-secondary: #64748b;
+  --color-text-muted: #94a3b8;
+  --color-border-base: #e8e8e8;
+
+  --font-heading: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-accent: 'Caveat', cursive;
+}
+
+@layer base {
+  html {
+    font-family: var(--tl-font-body);
+    color: var(--tl-text-primary);
+    background-color: var(--tl-bg-warm);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--tl-bg-warm);
+    color: var(--tl-text-primary);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--tl-font-heading);
+    color: var(--tl-text-primary);
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--tl-orange-primary);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  /* Responsive Layout Container */
+  .tl-container {
+    width: 100%;
+    max-width: var(--tl-container-max);
+    margin-inline: auto;
+    padding-inline: var(--tl-container-px);
+  }
+
+  .tl-section {
+    padding-block: 2.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .tl-section {
+      padding-block: 3rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .tl-section {
+      padding-block: 3.5rem;
+    }
+  }
+
+  /* Reusable Surface & Card Rules */
+  .tl-card {
+    background-color: var(--tl-card-bg);
+    border: var(--tl-card-border);
+    border-radius: var(--tl-radius-md);
+    box-shadow: var(--tl-shadow-xs);
+    transition:
+      transform var(--tl-duration-base) var(--tl-ease),
+      box-shadow var(--tl-duration-base) var(--tl-ease),
+      border-color var(--tl-duration-base) var(--tl-ease);
+  }
+
+  .tl-card-interactive:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--tl-shadow-md);
+    border-color: rgba(255, 107, 26, 0.3);
+  }
+
+  .tl-img-zoom {
+    transition: transform var(--tl-duration-slow) var(--tl-ease);
+  }
+
+  .group:hover .tl-img-zoom {
+    transform: scale(1.04);
+  }
+
+  /* Soft Hero Backdrop Gradient (crisp warm white left + soft peach wave right) */
+  .tl-hero-surface {
+    background:
+      radial-gradient(560px 420px at 74% 48%, rgba(255, 138, 61, 0.2) 0%, rgba(255, 224, 194, 0.45) 44%, transparent 76%),
+      radial-gradient(480px 360px at 94% 28%, rgba(255, 169, 107, 0.22) 0%, rgba(255, 241, 230, 0.35) 52%, transparent 80%),
+      linear-gradient(108deg, #ffffff 0%, #fffcf9 48%, #fff4ea 100%);
+  }
+
+  /* Subtle Section Heading Underline Accent */
+  .tl-heading-underline {
+    position: relative;
+    display: inline-block;
+  }
+
+  .tl-heading-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 3px;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, var(--tl-orange-primary) 0%, var(--tl-orange-secondary) 70%, transparent 100%);
+  }
+}
+
+/* Lightweight CSS Animations */
+@keyframes tlFadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tlSlideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.tl-animate-in {
+  animation: tlFadeInUp var(--tl-duration-slow) var(--tl-ease) both;
+}
+
+.tl-toast-enter {
+  animation: tlSlideInRight var(--tl-duration-base) var(--tl-ease) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

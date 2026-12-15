@@ -1,0 +1,111 @@
+/* ==========================================================================
+   TechLoop Typography Scale
+   Headings: Plus Jakarta Sans | Body: Inter | Accent: Caveat
+   ========================================================================== */
+
+.tl-display {
+  font-family: var(--tl-font-heading);
+  font-weight: 800;
+  font-size: clamp(2.05rem, 3.8vw, 3.35rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--tl-text-primary);
+}
+
+.tl-h1 {
+  font-family: var(--tl-font-heading);
+  font-weight: 800;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  line-height: 1.14;
+  letter-spacing: -0.025em;
+  color: var(--tl-text-primary);
+}
+
+.tl-h2 {
+  font-family: var(--tl-font-heading);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--tl-text-primary);
+}
+
+.tl-h3 {
+  font-family: var(--tl-font-heading);
+  font-weight: 700;
+  font-size: clamp(1.1rem, 1.4vw, 1.25rem);
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--tl-text-primary);
+}
+
+.tl-h4 {
+  font-family: var(--tl-font-heading);
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--tl-text-primary);
+}
+
+.tl-eyebrow-accent {
+  font-family: var(--tl-font-accent);
+  font-weight: 700;
+  font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+  line-height: 1.15;
+  color: var(--tl-orange-primary);
+  letter-spacing: 0.01em;
+}
+
+.tl-body-lg {
+  font-family: var(--tl-font-body);
+  font-weight: 400;
+  font-size: clamp(0.975rem, 1.2vw, 1.0625rem);
+  line-height: 1.6;
+  color: var(--tl-text-secondary);
+}
+
+.tl-body {
+  font-family: var(--tl-font-body);
+  font-weight: 400;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--tl-text-secondary);
+}
+
+.tl-body-sm {
+  font-family: var(--tl-font-body);
+  font-weight: 400;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--tl-text-secondary);
+}
+
+.tl-label {
+  font-family: var(--tl-font-body);
+  font-weight: 600;
+  font-size: 0.75rem;
+  line-height: 1.3;
+  letter-spacing: 0.02em;
+}
+
+.tl-btn-text {
+  font-family: var(--tl-font-heading);
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
+}
+
+.tl-nav-text {
+  font-family: var(--tl-font-body);
+  font-weight: 500;
+  font-size: 0.875rem;
+  line-height: 1.25;
+}
+
+.tl-price {
+  font-family: var(--tl-font-heading);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
